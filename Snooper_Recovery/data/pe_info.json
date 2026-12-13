@@ -1,0 +1,235 @@
+{
+  "file": "Snooper_copy.dll",
+  "size": 3907728,
+  "md5": "80922ec1c2b1715b5624f9ff00b705d1",
+  "sha1": "f37e00a2bbe35b1b7c15cf60932111985d3ff0cb",
+  "sha256": "205ff0693952253ce5c8c40b2d36dbee9ec88b551bf99fa3543535db838815d4",
+  "machine": "0x14c",
+  "arch": "x86 (i386)",
+  "timedatestamp_raw": 1795459749,
+  "timedatestamp_utc": "2026-11-23T18:49:09+00:00",
+  "characteristics": "0x2102",
+  "is_dll": true,
+  "linker": "14.29",
+  "entry_point_rva": "0xfe0d28",
+  "image_base": "0x10000000",
+  "size_of_image": "0xfe3000",
+  "subsystem": 2,
+  "dll_characteristics": "0x40",
+  "is_dotnet": false,
+  "has_tls": true,
+  "tls_callbacks_va": "0x10d0a020",
+  "overlay_offset": 3899904,
+  "overlay_size": 7824,
+  "sections": [
+    {
+      "index": 0,
+      "name": "(sem nome)",
+      "virtual_address": "0x1000",
+      "virtual_size": "0x205000",
+      "raw_size": "0xb0e00",
+      "entropy": 8.0,
+      "characteristics": "0xe0000040",
+      "exec": true,
+      "write": true,
+      "contains_entry_point": false
+    },
+    {
+      "index": 1,
+      "name": "(sem nome)",
+      "virtual_address": "0x206000",
+      "virtual_size": "0x50000",
+      "raw_size": "0x17400",
+      "entropy": 7.997,
+      "characteristics": "0xe0000040",
+      "exec": true,
+      "write": true,
+      "contains_entry_point": false
+    },
+    {
+      "index": 2,
+      "name": "(sem nome)",
+      "virtual_address": "0x256000",
+      "virtual_size": "0x40000",
+      "raw_size": "0x2200",
+      "entropy": 7.924,
+      "characteristics": "0xe0000040",
+      "exec": true,
+      "write": true,
+      "contains_entry_point": false
+    },
+    {
+      "index": 3,
+      "name": "(sem nome)",
+      "virtual_address": "0x296000",
+      "virtual_size": "0x1000",
+      "raw_size": "0x0",
+      "entropy": 0.0,
+      "characteristics": "0xe0000040",
+      "exec": true,
+      "write": true,
+      "contains_entry_point": false
+    },
+    {
+      "index": 4,
+      "name": "(sem nome)",
+      "virtual_address": "0x297000",
+      "virtual_size": "0x1000",
+      "raw_size": "0x0",
+      "entropy": 0.0,
+      "characteristics": "0xe0000040",
+      "exec": true,
+      "write": true,
+      "contains_entry_point": false
+    },
+    {
+      "index": 5,
+      "name": "(sem nome)",
+      "virtual_address": "0x298000",
+      "virtual_size": "0x19000",
+      "raw_size": "0x11400",
+      "entropy": 7.997,
+      "characteristics": "0xe0000040",
+      "exec": true,
+      "write": true,
+      "contains_entry_point": false
+    },
+    {
+      "index": 6,
+      "name": ".rsrc",
+      "virtual_address": "0x2b1000",
+      "virtual_size": "0x1000",
+      "raw_size": "0x600",
+      "entropy": 3.367,
+      "characteristics": "0x40000040",
+      "exec": false,
+      "write": false,
+      "contains_entry_point": false
+    },
+    {
+      "index": 7,
+      "name": "(sem nome)",
+      "virtual_address": "0x2b2000",
+      "virtual_size": "0xa55000",
+      "raw_size": "0x0",
+      "entropy": 0.0,
+      "characteristics": "0xe0000040",
+      "exec": true,
+      "write": true,
+      "contains_entry_point": false
+    },
+    {
+      "index": 8,
+      "name": ".data",
+      "virtual_address": "0xd07000",
+      "virtual_size": "0x2dc000",
+      "raw_size": "0x2dc000",
+      "entropy": 7.986,
+      "characteristics": "0xe0000040",
+      "exec": true,
+      "write": true,
+      "contains_entry_point": true
+    }
+  ],
+  "imports": [
+    {
+      "dll": "kernel32.dll",
+      "count": 4,
+      "functions": [
+        "GetModuleHandleA",
+        "GetProcAddress",
+        "ExitProcess",
+        "LoadLibraryA"
+      ]
+    },
+    {
+      "dll": "user32.dll",
+      "count": 1,
+      "functions": [
+        "MessageBoxA"
+      ]
+    },
+    {
+      "dll": "advapi32.dll",
+      "count": 1,
+      "functions": [
+        "RegCloseKey"
+      ]
+    },
+    {
+      "dll": "oleaut32.dll",
+      "count": 1,
+      "functions": [
+        "SysFreeString"
+      ]
+    },
+    {
+      "dll": "gdi32.dll",
+      "count": 1,
+      "functions": [
+        "CreateFontA"
+      ]
+    },
+    {
+      "dll": "shell32.dll",
+      "count": 1,
+      "functions": [
+        "ShellExecuteA"
+      ]
+    },
+    {
+      "dll": "version.dll",
+      "count": 1,
+      "functions": [
+        "GetFileVersionInfoA"
+      ]
+    },
+    {
+      "dll": "ole32.dll",
+      "count": 1,
+      "functions": [
+        "CoCreateInstance"
+      ]
+    },
+    {
+      "dll": "WINMM.dll",
+      "count": 1,
+      "functions": [
+        "timeEndPeriod"
+      ]
+    },
+    {
+      "dll": "IPHLPAPI.DLL",
+      "count": 1,
+      "functions": [
+        "GetAdaptersInfo"
+      ]
+    },
+    {
+      "dll": "bcrypt.dll",
+      "count": 1,
+      "functions": [
+        "BCryptCreateHash"
+      ]
+    }
+  ],
+  "import_total": 14,
+  "exports": [
+    {
+      "ordinal": 1,
+      "name": "ODGuard",
+      "rva": "0xe8b40"
+    }
+  ],
+  "version_info": {
+    "FileDescription": "Mods (Client) for RF 2.2.3.2 Version",
+    "FileVersion": "6.36.1",
+    "InternalName": "Snooper",
+    "LegalCopyright": "OWNDEV",
+    "ProductVersion": "0.0.0.0"
+  },
+  "resource_types": [
+    "RT_VERSION",
+    "RT_MANIFEST"
+  ]
+}

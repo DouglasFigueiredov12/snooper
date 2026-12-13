@@ -1,0 +1,15 @@
+VS_VERSION_INFO
+StringFileInfo
+380904b0
+FileDescription
+Mods (Client) for RF 2.2.3.2 Version
+FileVersion
+6.36.1
+InternalName
+Snooper
+LegalCopyright
+OWNDEV
+ProductVersion
+0.0.0.0
+VarFileInfo
+Translation

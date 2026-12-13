@@ -1,0 +1,14 @@
+{
+  "ascii_total": 16638,
+  "ascii_unicos": 16608,
+  "unicode_total": 15,
+  "unicode_unicos": 15,
+  "por_categoria": {
+    "caminho": 1,
+    "dll_dependencia": 12,
+    "protetor": 4,
+    "simbolo_api": 597,
+    "texto": 16005,
+    "url": 4
+  }
+}
